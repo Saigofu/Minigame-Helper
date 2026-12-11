@@ -1,6 +1,6 @@
 # Minigame Helper (All-in-One)
 
-A Warhammer 40,000: Darktide mod that adds on-screen help and optional automation to the game's minigames. Every feature can be turned on or off in the mod options.
+A Warhammer 40,000: Darktide mod that adds on-screen help and optional automation to the game's minigames, and clears the screen while you hold the Auspex. Every feature can be turned on or off in the mod options.
 
 ## Features
 
@@ -14,6 +14,10 @@ A Warhammer 40,000: Darktide mod that adds on-screen help and optional automatio
 | Train Balance | Arrows show which way to push the dot | Keeps the dot centred |
 
 Automatic mode is **off by default**.
+
+### Scanner View
+
+While you hold the Auspex, the mod can hide the crosshair, the stamina bar and dodge counter, the ability icons and the buff bar, and dim the subtitles and their background so the scan targets are easy to see. Everything returns as soon as you put the Auspex away.
 
 ## Requirements
 
@@ -35,11 +39,11 @@ Open **Options > Mod Options > Minigame Helper (All-in-One)**.
 | Option | Default |
 | --- | --- |
 | Toggle automatic mode key | Unassigned |
-| Automatic reaction delay (250 to 1500 ms; not used by Train Balance) | 350 ms |
+| Automatic reaction delay (250 to 1500 ms; not used by Train Balance or Decode Symbols) | 350 ms |
 | Highlight colour (orange, white, cyan, magenta, yellow; not used by Auspex Scan) | Orange |
 | Highlight opacity (40 to 255; not used by Auspex Scan) | 180 |
 
-Each minigame has its own **Enabled**, help and automatic options. Auspex Scan also lets you choose whether marks show through walls and whether they appear during the whole objective or only while holding the Auspex. Decode Symbols lets you choose how many rows ahead are shown.
+Each minigame has its own **Enabled**, help and automatic options. Auspex Scan also lets you choose whether marks show through walls and whether they appear during the whole objective or only while holding the Auspex. Decode Symbols lets you choose how many rows ahead are shown. Scanner View lets you pick which HUD elements are hidden and how visible the subtitles stay (20% of your normal subtitle opacity by default).
 
 ## Compatibility
 

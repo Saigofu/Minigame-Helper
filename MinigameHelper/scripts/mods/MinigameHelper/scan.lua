@@ -8,24 +8,7 @@ return function(core)
 	local next_refresh = 0
 	local session = {}
 
-	local function component(unit, name)
-		local unit_data = ScriptUnit.has_extension(unit, "unit_data_system")
-
-		return unit_data and unit_data:read_component(name)
-	end
-
-	local function player_unit()
-		local player = core.local_player()
-		local unit = player and player.player_unit
-
-		return unit and Unit.alive(unit) and unit
-	end
-
-	local function holding_scanner(unit)
-		local inventory = unit and component(unit, "inventory")
-
-		return inventory and inventory.wielded_slot == "slot_device"
-	end
+	local component, player_unit, holding_scanner = core.component, core.player_unit, core.holding_scanner
 
 	local function scannable(unit)
 		return unit and Unit.alive(unit) and ScriptUnit.has_extension(unit, "mission_objective_zone_scannable_system")
@@ -126,8 +109,7 @@ return function(core)
 		session = {}
 	end
 
-	mod.on_disabled = release_all
-	mod.on_unload = release_all
+	core.add_cleanup(release_all)
 
 	core.add_auto_setting("scan_auto")
 

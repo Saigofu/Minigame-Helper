@@ -3,7 +3,7 @@ return {
 		en = "Minigame Helper (All-in-One)",
 	},
 	mod_description = {
-		en = "Help and optional automation for every minigame: scan, decode symbols, matching, tree, frequency and train balance.",
+		en = "Help and optional automation for every minigame: scan, decode symbols, matching, tree, frequency and train balance, plus a clearer view while you hold the Auspex.",
 	},
 	message_auto_on = {
 		en = "Minigame Helper (All-in-One): automatic mode ON",
@@ -24,7 +24,7 @@ return {
 		en = "Automatic reaction delay (ms)",
 	},
 	auto_delay_tooltip = {
-		en = "How long automatic mode waits before each action. Higher is slower and looks more natural.",
+		en = "How long automatic mode waits before each action. Higher is slower and looks more natural. Decode Symbols ignores it because it has to act at the exact moment.",
 	},
 	highlight_color = {
 		en = "Highlight colour",
@@ -202,5 +202,50 @@ return {
 	},
 	balance_auto_tooltip = {
 		en = "Keeps the dot centred for you.",
+	},
+	scanview_group = {
+		en = "Scanner View",
+	},
+	scanview_enabled = {
+		en = "Enabled",
+	},
+	scanview_enabled_tooltip = {
+		en = "Turns every option for this minigame on or off.",
+	},
+	scanview_crosshair = {
+		en = "Hide crosshair",
+	},
+	scanview_crosshair_tooltip = {
+		en = "Hides the crosshair while you hold the Auspex.",
+	},
+	scanview_stamina = {
+		en = "Hide stamina and dodge counter",
+	},
+	scanview_stamina_tooltip = {
+		en = "Hides the stamina bar and the dodge counter while you hold the Auspex.",
+	},
+	scanview_abilities = {
+		en = "Hide ability icons",
+	},
+	scanview_abilities_tooltip = {
+		en = "Hides the ability and grenade icons while you hold the Auspex.",
+	},
+	scanview_buffs = {
+		en = "Hide buff bar",
+	},
+	scanview_buffs_tooltip = {
+		en = "Hides the buff and debuff icons while you hold the Auspex.",
+	},
+	scanview_subtitles = {
+		en = "Dim subtitles",
+	},
+	scanview_subtitles_tooltip = {
+		en = "Fades the subtitles and their background while you hold the Auspex.",
+	},
+	scanview_subtitle_opacity = {
+		en = "Subtitle opacity while scanning (%)",
+	},
+	scanview_subtitle_opacity_tooltip = {
+		en = "How visible the subtitles stay, as a percentage of your normal subtitle opacity.",
 	},
 }

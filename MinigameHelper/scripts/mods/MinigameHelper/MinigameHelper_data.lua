@@ -218,6 +218,56 @@ return {
 					},
 				},
 			},
+			{
+				setting_id = "scanview_group",
+				type = "group",
+				sub_widgets = {
+					{
+						setting_id = "scanview_enabled",
+						type = "checkbox",
+						tooltip = "scanview_enabled_tooltip",
+						default_value = true,
+					},
+					{
+						setting_id = "scanview_crosshair",
+						type = "checkbox",
+						tooltip = "scanview_crosshair_tooltip",
+						default_value = true,
+					},
+					{
+						setting_id = "scanview_stamina",
+						type = "checkbox",
+						tooltip = "scanview_stamina_tooltip",
+						default_value = true,
+					},
+					{
+						setting_id = "scanview_abilities",
+						type = "checkbox",
+						tooltip = "scanview_abilities_tooltip",
+						default_value = true,
+					},
+					{
+						setting_id = "scanview_buffs",
+						type = "checkbox",
+						tooltip = "scanview_buffs_tooltip",
+						default_value = true,
+					},
+					{
+						setting_id = "scanview_subtitles",
+						type = "checkbox",
+						tooltip = "scanview_subtitles_tooltip",
+						default_value = true,
+					},
+					{
+						setting_id = "scanview_subtitle_opacity",
+						type = "numeric",
+						tooltip = "scanview_subtitle_opacity_tooltip",
+						default_value = 20,
+						range = { 0, 100 },
+						decimals_number = 0,
+					},
+				},
+			},
 		},
 	},
 }

@@ -2,7 +2,7 @@ local MinigameSettings = require("scripts/settings/minigame/minigame_settings")
 local ViewSettings = require("scripts/ui/views/scanner_display_view/scanner_display_view_decode_symbols_settings")
 
 local HIGHLIGHT = "content/ui/materials/backgrounds/scanner/scanner_decode_symbol_highlight"
-local AIM_TOLERANCE = 0.25
+local AIM_TOLERANCE = 0.3
 local CONFIRM_TIMEOUT = 1.5
 local START_TIME_SLACK = 1
 
@@ -33,7 +33,7 @@ return function(core, minigames, pacing, color)
 				return
 			end
 
-			if pacing.settled(session, stage, t) and not pacing.waiting(session, stage, t) and on_center(minigame, t) then
+			if not pacing.waiting(session, stage, t) and on_center(minigame, t) then
 				pacing.press(session, frame)
 				pacing.expect(session, stage, t, CONFIRM_TIMEOUT)
 			end
