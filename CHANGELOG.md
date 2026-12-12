@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Fixed an error shown when opening the options, caused by the Subtitle opacity option name.
+
 ## 1.1.0
 
 - Added Scanner View: hides the crosshair, stamina and dodge counter, ability icons and buff bar, and dims the subtitles while you hold the Auspex.

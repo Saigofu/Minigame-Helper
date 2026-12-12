@@ -243,7 +243,7 @@ return {
 		en = "Fades the subtitles and their background while you hold the Auspex.",
 	},
 	scanview_subtitle_opacity = {
-		en = "Subtitle opacity while scanning (%)",
+		en = "Subtitle opacity while scanning (0 to 100)",
 	},
 	scanview_subtitle_opacity_tooltip = {
 		en = "How visible the subtitles stay, as a percentage of your normal subtitle opacity.",
