@@ -8,6 +8,7 @@ local HUD_ELEMENTS = {
 return function(core)
 	local mod = core.mod
 	local hidden = {}
+	local wanted = {}
 	local dimmed = setmetatable({}, { __mode = "k" })
 
 	local function holding_scanner()
@@ -15,7 +16,9 @@ return function(core)
 	end
 
 	local function wanted_elements()
-		local wanted = {}
+		for name in pairs(wanted) do
+			wanted[name] = nil
+		end
 
 		if holding_scanner() then
 			for option, classes in pairs(HUD_ELEMENTS) do

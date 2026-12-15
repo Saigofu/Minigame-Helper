@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Scanner View no longer creates a new table every frame while the scanner is out.
+
 ## 1.1.1
 
 - Fixed an error shown when opening the options, caused by the Subtitle opacity option name.
